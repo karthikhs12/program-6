@@ -1,8 +1,13 @@
 {
-"name":"program-6",
-"version":"1.0.0",
-"main":"index.js",
-"scripts":{"start":"node index.js"},
-"dependencies":{"express":"^4.18.2"}
+  "name": "program-6",
+  "version": "1.0.0",
+  "description": "Automated build pipeline using Docker and GitHub",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
 }
 
